@@ -4,11 +4,7 @@ Please use the translation if this document is not in your normal language.
 
 ## 是否支持 Firefox？
 
-暂不支持
-
-在扩展升级 `Manifest V3` 时，会尝试兼容
-
-> 注：firefox 推荐使用 `userChrome` 方式自动隐藏书签
+已经支持 [去安装](https://addons.mozilla.org/firefox/addon/ease-bookmarks/)
 
 ## 与其他同类扩展（比如 quick 书签菜单）的区别？
 
